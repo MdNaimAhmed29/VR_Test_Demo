@@ -1,0 +1,40 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"E:/VRTaskDemo/Content/Maps/VRTest.umap",
+				"E:/VRTaskDemo/Content/Blueprints/BP_VRGameMode.uasset",
+				"E:/VRTaskDemo/Content/Blueprints/BP_VRPawn.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/Cube.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/Cube1.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/Rulpi.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/Sphere.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/blinn1.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/floor.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert10.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert12.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert13.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert14.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert16.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert17.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert2.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert23.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert26.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert3.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert5.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert7.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert8.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/lambert9.uasset",
+				"E:/VRTaskDemo/Content/TEstModels/wall.uasset",
+				"E:/VRTaskDemo/Content/Interface/BPI_VRInteractable.uasset",
+				"E:/VRTaskDemo/Content/Blueprints/BP_BaseInteractable.uasset",
+				"E:/VRTaskDemo/Content/Blueprints/BP_Ball.uasset",
+				"E:/VRTaskDemo/Content/Blueprints/BP_Cube.uasset",
+				"E:/VRTaskDemo/Content/Blueprints/BP_Cube_2.uasset"
+			]
+		}
+	]
+}
